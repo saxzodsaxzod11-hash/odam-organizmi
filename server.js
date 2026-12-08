@@ -1,0 +1,12 @@
+const express=require("express"),fs=require("fs"),path=require("path");
+const app=express(),PORT=process.env.PORT||3000,DATA=path.join(__dirname,"data"),NOTES=path.join(DATA,"notes.json");
+app.use(express.json({limit:"1mb"}));app.use(express.static(path.join(__dirname,"public")));
+const read=()=>{try{return JSON.parse(fs.readFileSync(NOTES,"utf8"))}catch{return []}};
+const write=x=>fs.writeFileSync(NOTES,JSON.stringify(x,null,2));
+app.get("/api/health",(_q,s)=>s.json({status:"ok",app:"HUMAN BODY 3D"}));
+app.get("/api/organs",(_q,s)=>s.sendFile(path.join(DATA,"organs.json")));
+app.get("/api/notes",(_q,s)=>s.json(read()));
+app.post("/api/notes",(q,s)=>{let {title,body,organId=""}=q.body||{};if(!title?.trim()||!body?.trim())return s.status(400).json({error:"Sarlavha va matnni kiriting."});let n={id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),title:title.trim().slice(0,100),body:body.trim().slice(0,3000),organId,createdAt:new Date().toISOString()};let a=[n,...read()].slice(0,200);write(a);s.status(201).json(n)});
+app.delete("/api/notes/:id",(q,s)=>{let a=read(),b=a.filter(n=>n.id!==q.params.id);if(a.length===b.length)return s.status(404).json({error:"Eslatma topilmadi"});write(b);s.json({ok:true})});
+app.get("*",(_q,s)=>s.sendFile(path.join(__dirname,"public","index.html")));
+app.listen(PORT,()=>console.log(`HUMAN BODY 3D: http://localhost:${PORT}`));

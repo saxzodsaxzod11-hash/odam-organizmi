@@ -1,0 +1,393 @@
+[
+  {
+    "id": "heart",
+    "name": "Yurak",
+    "latin": "Cor",
+    "system": "Yurak-qon tomir tizimi",
+    "sex": "both",
+    "color": "#ef5b70",
+    "summary": "Qon aylanish tizimining markaziy mushak a'zosi. Qonni o'pka va butun tana bo'ylab haydaydi.",
+    "function": [
+      "Qonni o'pka tomon haydash",
+      "Kislorodga boy qonni tana to'qimalariga yetkazish",
+      "Qon aylanish bosimini saqlashda qatnashish"
+    ],
+    "structure": [
+      "O'ng va chap bo'lmacha",
+      "O'ng va chap qorincha",
+      "Yurak klapanlari",
+      "Endokard, miokard va epikard"
+    ],
+    "location": "Ko'krak qafasida, ikki o'pka orasidagi ko'ks oralig'ida joylashadi.",
+    "clinical": "Koronar arteriya kasalligi, aritmiyalar va yurak yetishmovchiligi yurak faoliyatiga ta'sir qilishi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "brain",
+    "name": "Bosh miya",
+    "latin": "Encephalon",
+    "system": "Nerv tizimi",
+    "sex": "both",
+    "color": "#b58bea",
+    "summary": "Markaziy nerv tizimining asosiy qismi. Sezgi, harakat, xotira va fikrlashni boshqaradi.",
+    "function": [
+      "Sezgi axborotini qayta ishlash",
+      "Ixtiyoriy harakatlarni boshqarish",
+      "Xotira, til va fikrlashda qatnashish"
+    ],
+    "structure": [
+      "Katta miya yarimsharlari",
+      "Miyacha",
+      "Miya ustuni",
+      "Oraliq miya"
+    ],
+    "location": "Bosh suyagi ichida joylashgan.",
+    "clinical": "Insult, epilepsiya va bosh miya jarohatlari miya faoliyatiga ta'sir qilishi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "lungs",
+    "name": "O'pka",
+    "latin": "Pulmones",
+    "system": "Nafas olish tizimi",
+    "sex": "both",
+    "color": "#65b8df",
+    "summary": "Gaz almashinuvi sodir bo'ladigan juft a'zo. Kislorod qonga o'tadi, karbonat angidrid chiqariladi.",
+    "function": [
+      "Kislorodni qonga o'tkazish",
+      "Karbonat angidridni chiqarish",
+      "Kislota-ishqor muvozanatida qatnashish"
+    ],
+    "structure": [
+      "O'ng o'pka — uch bo'lak",
+      "Chap o'pka — ikki bo'lak",
+      "Bronxlar va bronxiolalar",
+      "Alveolalar va plevra"
+    ],
+    "location": "Ko'krak qafasida, yurakning ikki yonida.",
+    "clinical": "Astma, pnevmoniya va surunkali obstruktiv o'pka kasalligi nafas olishga ta'sir qiladi.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "liver",
+    "name": "Jigar",
+    "latin": "Hepar",
+    "system": "Ovqat hazm qilish tizimi",
+    "sex": "both",
+    "color": "#c98a55",
+    "summary": "Moddalar almashinuvi, safro ishlab chiqarish va zaxira saqlashda qatnashadigan yirik a'zo.",
+    "function": [
+      "Safro ishlab chiqarish",
+      "Oziq moddalar almashinuvini boshqarish",
+      "Glikogen va vitaminlarni zaxiralash",
+      "Dori moddalarini metabolizm qilish"
+    ],
+    "structure": [
+      "O'ng va chap bo'lak",
+      "Gepatotsitlar",
+      "Jigar sinusoidlari",
+      "O't yo'llari"
+    ],
+    "location": "Qorin bo'shlig'ining yuqori o'ng qismida, diafragma ostida.",
+    "clinical": "Gepatit, yog'li jigar kasalligi va sirroz jigar faoliyatiga ta'sir qilishi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "stomach",
+    "name": "Oshqozon",
+    "latin": "Gaster",
+    "system": "Ovqat hazm qilish tizimi",
+    "sex": "both",
+    "color": "#e69b75",
+    "summary": "Ovqatni saqlaydi, aralashtiradi va me'da shirasi yordamida hazm jarayonini boshlaydi.",
+    "function": [
+      "Ovqatni vaqtincha saqlash",
+      "Mexanik aralashtirish",
+      "Kislota va fermentlar bilan hazm qilish"
+    ],
+    "structure": [
+      "Kardiya",
+      "Fundus",
+      "Tana qismi",
+      "Pilorik qism",
+      "Shilliq va mushak qavatlari"
+    ],
+    "location": "Qorin bo'shlig'ining yuqori chap qismida.",
+    "clinical": "Gastrit, peptik yara va reflyuks uchrashi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "kidneys",
+    "name": "Buyraklar",
+    "latin": "Renes",
+    "system": "Siydik ajratish tizimi",
+    "sex": "both",
+    "color": "#b86d75",
+    "summary": "Qonni filtrlab, siydik hosil qiladi va suyuqlik-elektrolit muvozanatini boshqaradi.",
+    "function": [
+      "Chiqindi moddalarni chiqarish",
+      "Suv va elektrolit muvozanatini tartibga solish",
+      "Qon bosimini boshqarishda qatnashish",
+      "Eritropoetin ishlab chiqarish"
+    ],
+    "structure": [
+      "Po'stloq qavat",
+      "Mag'iz qavat",
+      "Buyrak jomchasi",
+      "Nefronlar"
+    ],
+    "location": "Bel sohasida, umurtqa pog'onasining ikki yonida.",
+    "clinical": "Buyrak toshlari, siydik yo'llari infeksiyasi va surunkali buyrak kasalligi uchrashi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "intestines",
+    "name": "Ichaklar",
+    "latin": "Intestinum",
+    "system": "Ovqat hazm qilish tizimi",
+    "sex": "both",
+    "color": "#d6a36c",
+    "summary": "Ovqat hazmi, oziq moddalar va suv so'rilishi hamda chiqindilar chiqarilishida qatnashadi.",
+    "function": [
+      "Oziq moddalarni so'rish",
+      "Suv va elektrolitlarni so'rish",
+      "Ichak mikrobiotasi bilan o'zaro ta'sir"
+    ],
+    "structure": [
+      "O'n ikki barmoq ichak",
+      "Och ichak",
+      "Yonbosh ichak",
+      "Yo'g'on ichak",
+      "To'g'ri ichak"
+    ],
+    "location": "Qorin bo'shlig'ida oshqozondan keyin joylashadi.",
+    "clinical": "Ichak infeksiyalari va yallig'lanishli ichak kasalliklari uchrashi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "skeleton",
+    "name": "Skelet",
+    "latin": "Systema skeletale",
+    "system": "Tayanch-harakat tizimi",
+    "sex": "both",
+    "color": "#e6e0d2",
+    "summary": "Tanaga tayanch beradi, ichki a'zolarni himoya qiladi va harakatni ta'minlaydi.",
+    "function": [
+      "Tanaga shakl va tayanch berish",
+      "Muhim a'zolarni himoya qilish",
+      "Qon hujayralari hosil bo'lishida qatnashish",
+      "Minerallarni saqlash"
+    ],
+    "structure": [
+      "Bosh skeleti",
+      "Umurtqa pog'onasi",
+      "Ko'krak qafasi",
+      "Qo'l-oyoq suyaklari"
+    ],
+    "location": "Butun tana bo'ylab joylashgan suyaklar va bo'g'imlardan tashkil topgan.",
+    "clinical": "Osteoporoz, sinishlar va bo'g'im kasalliklari uchrashi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "muscles",
+    "name": "Mushaklar",
+    "latin": "Systema musculare",
+    "system": "Tayanch-harakat tizimi",
+    "sex": "both",
+    "color": "#bd6572",
+    "summary": "Qisqarish orqali harakat, tana holatini saqlash va issiqlik ishlab chiqarishni ta'minlaydi.",
+    "function": [
+      "Tana va qo'l-oyoq harakatlari",
+      "Tana holatini saqlash",
+      "Issiqlik hosil qilish"
+    ],
+    "structure": [
+      "Skelet mushaklari",
+      "Silliq mushaklar",
+      "Yurak mushagi"
+    ],
+    "location": "Suyaklarda, ichki a'zolar devorida va yurakda joylashadi.",
+    "clinical": "Mushak cho'zilishi va nerv-mushak kasalliklari uchrashi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "bladder",
+    "name": "Siydik pufagi",
+    "latin": "Vesica urinaria",
+    "system": "Siydik ajratish tizimi",
+    "sex": "both",
+    "color": "#7db8c9",
+    "summary": "Buyraklarda hosil bo'lgan siydikni vaqtincha to'playdi va siyish vaqtida chiqaradi.",
+    "function": [
+      "Siydikni vaqtincha saqlash",
+      "Siyish refleksida qatnashish"
+    ],
+    "structure": [
+      "Pufak cho'qqisi",
+      "Tana qismi",
+      "Tub va bo'yin qismi",
+      "Detruzor mushagi"
+    ],
+    "location": "Kichik chanoq bo'shlig'ida, qov suyagi orqasida.",
+    "clinical": "Sistit va siydik tutilishi kabi holatlar uchrashi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "thyroid",
+    "name": "Qalqonsimon bez",
+    "latin": "Glandula thyroidea",
+    "system": "Endokrin tizim",
+    "sex": "both",
+    "color": "#d18cc2",
+    "summary": "Metabolizm, o'sish va rivojlanishga ta'sir qiluvchi gormonlarni ishlab chiqaradi.",
+    "function": [
+      "Moddalar almashinuviga ta'sir qilish",
+      "Tana haroratini boshqarishda qatnashish",
+      "O'sish va rivojlanishga ta'sir qilish"
+    ],
+    "structure": [
+      "O'ng bo'lak",
+      "Chap bo'lak",
+      "Istmus",
+      "Follikulalar"
+    ],
+    "location": "Bo'yinning old qismida, kekirdak oldi va ikki yonida.",
+    "clinical": "Gipotireoz, gipertireoz va bez tugunlari uchrashi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "uterus",
+    "name": "Bachadon",
+    "latin": "Uterus",
+    "system": "Ayol reproduktiv tizimi",
+    "sex": "female",
+    "color": "#d96d91",
+    "summary": "Homiladorlik yuz berganda embrion va homila rivojlanadigan mushakli a'zo.",
+    "function": [
+      "Hayz siklida endometriyning o'zgarishi",
+      "Implantatsiya uchun muhit yaratish",
+      "Homiladorlikda homilani ko'tarish",
+      "Tug'ruq vaqtida qisqarish"
+    ],
+    "structure": [
+      "Bachadon tubi",
+      "Bachadon tanasi",
+      "Bachadon bo'yni",
+      "Endometriy va miometriy"
+    ],
+    "location": "Kichik chanoqda, siydik pufagi va to'g'ri ichak orasida.",
+    "clinical": "Mioma, endometrioz va endometrit bachadon bilan bog'liq holatlardir.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "ovaries",
+    "name": "Tuxumdonlar",
+    "latin": "Ovaria",
+    "system": "Ayol reproduktiv tizimi",
+    "sex": "female",
+    "color": "#c57caa",
+    "summary": "Tuxum hujayralar yetilishi hamda estrogen va progesteron ishlab chiqarilishida qatnashadi.",
+    "function": [
+      "Tuxum hujayra rivojlanishi",
+      "Ovulyatsiya",
+      "Jinsiy gormonlar ishlab chiqarish"
+    ],
+    "structure": [
+      "Po'stloq qavat",
+      "Mag'iz qavat",
+      "Follikulalar",
+      "Sariq tana"
+    ],
+    "location": "Kichik chanoqda, bachadonning ikki yonida.",
+    "clinical": "Tuxumdon kistalari va polikistik tuxumdon sindromi uchrashi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "prostate",
+    "name": "Prostata bezi",
+    "latin": "Prostata",
+    "system": "Erkak reproduktiv tizimi",
+    "sex": "male",
+    "color": "#7e9fd6",
+    "summary": "Urug' suyuqligi tarkibiga kiruvchi sekret ishlab chiqaradi va reproduktiv jarayonda qatnashadi.",
+    "function": [
+      "Prostata sekretini ishlab chiqarish",
+      "Urug' suyuqligi tarkibiga hissa qo'shish"
+    ],
+    "structure": [
+      "Bez to'qimasi",
+      "Fibromushak stromasi",
+      "Prostata yo'llari"
+    ],
+    "location": "Siydik pufagi ostida, siydik chiqarish kanalining boshlang'ich qismini o'rab turadi.",
+    "clinical": "Prostatit va prostata bezining yaxshi sifatli kattalashuvi uchrashi mumkin.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  },
+  {
+    "id": "testes",
+    "name": "Moyaklar",
+    "latin": "Testes",
+    "system": "Erkak reproduktiv tizimi",
+    "sex": "male",
+    "color": "#82b7bd",
+    "summary": "Spermatozoidlar va testosteron ishlab chiqaradigan juft reproduktiv bezlar.",
+    "function": [
+      "Spermatozoidlar ishlab chiqarish",
+      "Testosteron ishlab chiqarish"
+    ],
+    "structure": [
+      "Urug' hosil qiluvchi naychalar",
+      "Sertoli hujayralari",
+      "Leydig hujayralari",
+      "Moyak ortig'i"
+    ],
+    "location": "Yorg'oq ichida joylashadi.",
+    "clinical": "Orxit, varikotsele va moyak torsiyasi tibbiy baholashni talab qiladi.",
+    "facts": [
+      "Bu a'zo organizm faoliyatida muhim vazifa bajaradi.",
+      "Tuzilishi va faoliyati boshqa tana tizimlari bilan chambarchas bog'liq."
+    ]
+  }
+]
